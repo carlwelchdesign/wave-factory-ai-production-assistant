@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "synthetic-arrangement-note",
+      "title": "Synthetic arrangement note",
+      "owner": "Project test fixture",
+      "rightsBasis": "Original synthetic content",
+      "allowedUse": "Automated tests and local demonstrations",
+      "provenance": "Created for this repository",
+      "retention": "Until fixture is replaced",
+      "approvedBy": "Repository owner",
+      "approvedAt": "YYYY-MM-DD",
+      "contentPath": null
+    }
+  ]
+}

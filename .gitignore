@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Private source material and raw media
+corpus/private/
+corpus/raw/
+corpus/transcripts/raw/
+corpus/**/*private*
+transcripts/
+recordings/
+audio/
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+*.m4a
+
+# Local tooling
+.DS_Store
+*.log
+.vercel/
+.turbo/
+.idea/
+.vscode/
